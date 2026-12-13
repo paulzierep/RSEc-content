@@ -26,7 +26,6 @@
     "link": "https://workflowhub.eu/workflows/1104?version=2",
     "mapped_tools": [
         "bedtools",
-        "blobtoolkit",
         "busco",
         "diamond",
         "genomescope_2.0",
