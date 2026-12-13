@@ -15,6 +15,6 @@ tags:
 - tag: role::devel-lib
 popcon:
 - insts: 37
-  olde: 28
-  recent: 5
+  olde: 26
+  recent: 7
   vote: 4

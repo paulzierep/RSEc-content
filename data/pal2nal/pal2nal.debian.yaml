@@ -19,7 +19,7 @@ bib:
 - key: doi
   value: 10.1093/nar/gkl315
 popcon:
-- insts: 213
+- insts: 211
   olde: 175
-  recent: 29
-  vote: 9
+  recent: 28
+  vote: 8

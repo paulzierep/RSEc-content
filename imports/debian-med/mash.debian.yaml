@@ -17,7 +17,7 @@ bib:
 - key: doi
   value: 10.1186/s13059-016-0997-x
 popcon:
-- insts: 139
-  olde: 101
-  recent: 28
-  vote: 10
+- insts: 137
+  olde: 103
+  recent: 27
+  vote: 7

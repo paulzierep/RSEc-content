@@ -30,7 +30,7 @@ tags:
 - tag: works-with::image:raster
 - tag: x11::application
 popcon:
-- insts: 532
-  olde: 389
-  recent: 90
-  vote: 53
+- insts: 535
+  olde: 404
+  recent: 83
+  vote: 48

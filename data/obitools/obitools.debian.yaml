@@ -19,7 +19,7 @@ bib:
 - key: doi
   value: 10.1111/1755-0998.12428
 popcon:
-- insts: 129
-  olde: 95
-  recent: 28
-  vote: 6
+- insts: 126
+  olde: 94
+  recent: 27
+  vote: 5

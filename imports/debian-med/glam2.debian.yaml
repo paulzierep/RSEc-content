@@ -36,9 +36,9 @@ tags:
 - tag: works-with-format::plaintext
 - tag: works-with::TODO
 popcon:
-- insts: 138
+- insts: 136
   olde: 105
-  recent: 28
+  recent: 26
   vote: 5
 descr:
 - package: glam2

@@ -15,7 +15,7 @@ bib:
 - key: doi
   value: 10.1006/jmbi.1998.2400
 popcon:
-- insts: 132
+- insts: 129
   olde: 33
   recent: 21
-  vote: 78
+  vote: 75

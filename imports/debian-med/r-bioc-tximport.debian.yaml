@@ -19,7 +19,7 @@ bib:
 - key: doi
   value: 10.12688/f1000research.7563.1
 popcon:
-- insts: 159
+- insts: 155
   olde: 122
-  recent: 29
-  vote: 8
+  recent: 26
+  vote: 7

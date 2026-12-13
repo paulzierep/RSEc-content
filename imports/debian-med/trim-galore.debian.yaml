@@ -18,7 +18,7 @@ registries:
 - entry: trim-galore
   name: guix
 popcon:
-- insts: 215
-  olde: 183
-  recent: 26
-  vote: 6
+- insts: 207
+  olde: 177
+  recent: 25
+  vote: 5

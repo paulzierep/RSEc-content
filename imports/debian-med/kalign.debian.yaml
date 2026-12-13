@@ -38,7 +38,7 @@ tags:
 - tag: works-with-format::plaintext
 - tag: works-with::TODO
 popcon:
-- insts: 268
-  olde: 206
-  recent: 48
-  vote: 14
+- insts: 264
+  olde: 205
+  recent: 47
+  vote: 12

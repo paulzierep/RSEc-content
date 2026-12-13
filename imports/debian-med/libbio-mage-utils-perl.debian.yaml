@@ -13,7 +13,7 @@ tags:
 - tag: field::biology:bioinformatics
 - tag: implemented-in::perl
 popcon:
-- insts: 110
-  olde: 82
+- insts: 107
+  olde: 80
   recent: 25
-  vote: 3
+  vote: 2

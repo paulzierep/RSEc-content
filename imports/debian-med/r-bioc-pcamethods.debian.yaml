@@ -19,7 +19,7 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/btm069
 popcon:
-- insts: 156
-  olde: 120
-  recent: 28
+- insts: 152
+  olde: 117
+  recent: 27
   vote: 8

@@ -12,8 +12,8 @@ registries:
 - entry: r-corrplot
   name: conda:conda-forge
 popcon:
-- insts: 1279
+- insts: 1274
   nofiles: 1
-  olde: 1014
-  recent: 107
-  vote: 157
+  olde: 1020
+  recent: 104
+  vote: 149

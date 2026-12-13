@@ -12,7 +12,7 @@ registries:
 - entry: recan
   name: PyPI
 popcon:
-- insts: 127
-  olde: 95
+- insts: 124
+  olde: 92
   recent: 27
   vote: 5

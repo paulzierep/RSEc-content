@@ -42,6 +42,6 @@ tags:
 - tag: x11::application
 popcon:
 - insts: 177
-  olde: 134
-  recent: 29
+  olde: 136
+  recent: 27
   vote: 14

@@ -20,7 +20,7 @@ tags:
 - tag: works-with::image
 - tag: x11::application
 popcon:
-- insts: 122
-  olde: 96
-  recent: 2
-  vote: 24
+- insts: 123
+  olde: 92
+  recent: 4
+  vote: 27

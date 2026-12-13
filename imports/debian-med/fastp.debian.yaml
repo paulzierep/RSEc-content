@@ -17,7 +17,7 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/bty560
 popcon:
-- insts: 162
-  olde: 124
+- insts: 159
+  olde: 118
   recent: 30
-  vote: 8
+  vote: 11

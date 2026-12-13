@@ -16,7 +16,7 @@ tags:
 - tag: use::viewing
 - tag: x11::application
 popcon:
-- insts: 135
-  olde: 123
-  recent: 3
+- insts: 136
+  olde: 122
+  recent: 5
   vote: 9

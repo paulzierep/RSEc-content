@@ -17,7 +17,7 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/bti079
 popcon:
-- insts: 72
-  olde: 66
-  recent: 4
+- insts: 73
+  olde: 68
+  recent: 3
   vote: 2

@@ -27,7 +27,7 @@ tags:
 - tag: works-with-format::xml
 - tag: works-with::TODO
 popcon:
-- insts: 136
-  olde: 98
-  recent: 27
-  vote: 11
+- insts: 133
+  olde: 99
+  recent: 24
+  vote: 10

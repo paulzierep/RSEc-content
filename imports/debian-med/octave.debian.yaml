@@ -18,8 +18,8 @@ tags:
 - tag: role::program
 - tag: suite::gnu
 popcon:
-- insts: 4346
+- insts: 4368
   nofiles: 1
-  olde: 3519
+  olde: 3548
   recent: 209
-  vote: 617
+  vote: 610

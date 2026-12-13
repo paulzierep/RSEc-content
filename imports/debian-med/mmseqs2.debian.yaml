@@ -22,7 +22,7 @@ bib:
   rank: 1
   value: 10.1101/2020.11.27.401018
 popcon:
-- insts: 143
-  olde: 107
+- insts: 140
+  olde: 104
   recent: 27
   vote: 9

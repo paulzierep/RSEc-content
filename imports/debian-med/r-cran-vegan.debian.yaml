@@ -16,8 +16,8 @@ registries:
 - entry: r-vegan
   name: conda:conda-forge
 popcon:
-- insts: 1550
+- insts: 1544
   nofiles: 1
-  olde: 1260
-  recent: 107
-  vote: 182
+  olde: 1266
+  recent: 106
+  vote: 171

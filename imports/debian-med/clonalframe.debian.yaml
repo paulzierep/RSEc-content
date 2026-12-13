@@ -20,7 +20,7 @@ tags:
 - tag: implemented-in::c++
 - tag: role::program
 popcon:
-- insts: 135
-  olde: 104
-  recent: 27
+- insts: 132
+  olde: 103
+  recent: 25
   vote: 4
