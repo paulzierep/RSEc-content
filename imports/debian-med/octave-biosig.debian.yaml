@@ -2,7 +2,7 @@ package: octave-biosig
 distribution: debian
 release: sid
 component: main
-version: 4.0.2
+version: 4.0.5
 source: biosig
 homepage: https://biosig.sourceforge.io/
 license: unknown

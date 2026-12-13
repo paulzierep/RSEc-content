@@ -19,7 +19,7 @@ bib:
 - key: doi
   value: 10.1261/rna.069708.118
 popcon:
-- insts: 129
-  olde: 95
+- insts: 126
+  olde: 93
   recent: 27
-  vote: 7
+  vote: 6

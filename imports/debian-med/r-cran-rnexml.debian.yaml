@@ -14,7 +14,7 @@ registries:
 - entry: r-rnexml
   name: conda:conda-forge
 popcon:
-- insts: 166
-  olde: 128
-  recent: 29
-  vote: 9
+- insts: 161
+  olde: 123
+  recent: 27
+  vote: 11

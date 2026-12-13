@@ -14,7 +14,7 @@ registries:
 - entry: qcumber
   name: conda:bioconda
 popcon:
-- insts: 125
+- insts: 121
   olde: 93
-  recent: 26
-  vote: 6
+  recent: 23
+  vote: 5

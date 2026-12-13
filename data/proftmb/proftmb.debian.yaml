@@ -14,7 +14,7 @@ registries:
 - entry: proftmb
   name: bio.tools
 popcon:
-- insts: 133
-  olde: 102
-  recent: 27
+- insts: 130
+  olde: 101
+  recent: 25
   vote: 4

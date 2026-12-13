@@ -46,7 +46,7 @@ tags:
 - tag: works-with::TODO
 - tag: x11::application
 popcon:
-- insts: 164
+- insts: 159
   olde: 128
-  recent: 29
-  vote: 7
+  recent: 26
+  vote: 5

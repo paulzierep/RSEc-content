@@ -15,7 +15,7 @@ bib:
 - key: doi
   value: 10.1016/j.jsb.2012.09.006
 popcon:
-- insts: 127
-  olde: 93
-  recent: 30
+- insts: 124
+  olde: 94
+  recent: 26
   vote: 4

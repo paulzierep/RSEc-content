@@ -19,7 +19,7 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/btv120
 popcon:
-- insts: 129
-  olde: 94
+- insts: 126
+  olde: 92
   recent: 27
-  vote: 8
+  vote: 7

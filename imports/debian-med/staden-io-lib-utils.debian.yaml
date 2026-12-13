@@ -22,7 +22,7 @@ tags:
 - tag: scope::utility
 - tag: use::analysing
 popcon:
-- insts: 142
-  olde: 100
-  recent: 31
+- insts: 140
+  olde: 102
+  recent: 27
   vote: 11

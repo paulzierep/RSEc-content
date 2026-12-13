@@ -18,7 +18,7 @@ registries:
 - entry: r-genomicranges
   name: guix
 popcon:
-- insts: 291
-  olde: 225
-  recent: 33
+- insts: 283
+  olde: 221
+  recent: 29
   vote: 33

@@ -19,7 +19,7 @@ tags:
 - tag: works-with::text
 - tag: x11::application
 popcon:
-- insts: 811
-  olde: 678
-  recent: 85
-  vote: 48
+- insts: 813
+  olde: 689
+  recent: 80
+  vote: 44

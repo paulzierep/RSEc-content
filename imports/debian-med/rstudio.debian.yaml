@@ -8,11 +8,11 @@ homepage: https://rstudio.com/
 license: AGPL-3.0
 blend: pkg-r
 popcon:
-- insts: 2001
-  nofiles: 3
-  olde: 1339
-  recent: 127
-  vote: 532
+- insts: 2034
+  nofiles: 2
+  olde: 1396
+  recent: 122
+  vote: 514
 descr:
 - package: rstudio
   description: GNU R IDE

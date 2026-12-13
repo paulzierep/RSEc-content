@@ -15,7 +15,7 @@ bib:
 - key: doi
   value: 10.7287/peerj.preprints.970v1
 popcon:
-- insts: 282
-  olde: 203
-  recent: 34
-  vote: 45
+- insts: 277
+  olde: 206
+  recent: 32
+  vote: 39

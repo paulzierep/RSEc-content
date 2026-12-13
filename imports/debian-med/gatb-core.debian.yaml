@@ -17,7 +17,7 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/btu406
 popcon:
-- insts: 134
-  olde: 101
+- insts: 131
+  olde: 99
   recent: 28
-  vote: 5
+  vote: 4

@@ -8,10 +8,10 @@ homepage: https://github.com/deeptools/pyBigWig
 license: MIT
 blend: debian-med
 popcon:
-- insts: 140
-  olde: 97
-  recent: 30
-  vote: 13
+- insts: 137
+  olde: 99
+  recent: 26
+  vote: 12
 descr:
 - package: python3-pybigwig
   description: read/write chromosomal sequence data in bigWig files

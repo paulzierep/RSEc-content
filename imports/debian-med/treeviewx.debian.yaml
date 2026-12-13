@@ -32,7 +32,7 @@ tags:
 - tag: works-with::TODO
 - tag: x11::application
 popcon:
-- insts: 143
+- insts: 141
   olde: 109
-  recent: 28
-  vote: 6
+  recent: 27
+  vote: 5

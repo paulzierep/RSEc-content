@@ -18,7 +18,7 @@ bib:
   rank: 1
   value: 10.1038/ng.3679
 popcon:
-- insts: 130
+- insts: 127
   olde: 36
-  recent: 21
-  vote: 73
+  recent: 19
+  vote: 72

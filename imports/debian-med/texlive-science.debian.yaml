@@ -23,8 +23,8 @@ tags:
 - tag: works-with::graphs
 - tag: works-with::text
 popcon:
-- insts: 9119
-  nofiles: 2
-  olde: 5681
-  recent: 434
-  vote: 3002
+- insts: 9191
+  nofiles: 1
+  olde: 5728
+  recent: 545
+  vote: 2917

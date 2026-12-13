@@ -15,7 +15,7 @@ bib:
 - key: doi
   value: 10.1101/gr.216465.116
 popcon:
-- insts: 125
-  olde: 91
+- insts: 122
+  olde: 90
   recent: 28
-  vote: 6
+  vote: 4

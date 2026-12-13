@@ -14,7 +14,7 @@ registries:
 - entry: pytorch-cpu
   name: conda:conda-forge
 popcon:
-- insts: 1177
-  olde: 732
-  recent: 170
-  vote: 275
+- insts: 1192
+  olde: 768
+  recent: 157
+  vote: 267

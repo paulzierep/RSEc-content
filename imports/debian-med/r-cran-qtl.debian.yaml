@@ -30,6 +30,6 @@ tags:
 - tag: suite::gnu
 popcon:
 - insts: 487
-  olde: 386
-  recent: 82
-  vote: 19
+  olde: 387
+  recent: 79
+  vote: 21

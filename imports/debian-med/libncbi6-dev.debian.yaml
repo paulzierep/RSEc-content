@@ -37,7 +37,7 @@ tags:
 - tag: works-with-format::xml
 - tag: works-with::biological-sequence
 popcon:
-- insts: 117
-  olde: 87
+- insts: 113
+  olde: 84
   recent: 25
-  vote: 5
+  vote: 4

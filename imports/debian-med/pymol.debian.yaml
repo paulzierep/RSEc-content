@@ -34,7 +34,7 @@ tags:
 - tag: works-with::image
 - tag: x11::application
 popcon:
-- insts: 902
-  olde: 801
-  recent: 43
-  vote: 58
+- insts: 894
+  olde: 798
+  recent: 39
+  vote: 57

@@ -35,7 +35,7 @@ bib:
 - key: doi
   value: 10.1101/gr.111351.110
 popcon:
-- insts: 128
-  olde: 92
-  recent: 30
-  vote: 6
+- insts: 125
+  olde: 93
+  recent: 28
+  vote: 4

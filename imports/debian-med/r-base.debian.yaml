@@ -18,8 +18,8 @@ tags:
 - tag: role::metapackage
 - tag: suite::gnu
 popcon:
-- insts: 4355
-  nofiles: 4134
+- insts: 4412
+  nofiles: 4191
   olde: 132
-  recent: 31
-  vote: 58
+  recent: 32
+  vote: 57

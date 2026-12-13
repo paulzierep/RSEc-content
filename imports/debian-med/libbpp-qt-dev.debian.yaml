@@ -13,7 +13,7 @@ tags:
 - tag: role::devel-lib
 - tag: uitoolkit::qt
 popcon:
-- insts: 110
-  olde: 80
-  recent: 25
-  vote: 5
+- insts: 106
+  olde: 76
+  recent: 26
+  vote: 4
