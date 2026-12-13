@@ -43,7 +43,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-12-06T01:29:24.963690Z",
+    "lastUpdate": "2026-12-13T01:44:18.414479Z",
     "license": "MIT",
     "name": "BiocDuckDB",
     "operatingSystem": [
@@ -62,6 +62,6 @@
         "Library"
     ],
     "version": [
-        "1.0.6"
+        "1.0.8"
     ]
 }

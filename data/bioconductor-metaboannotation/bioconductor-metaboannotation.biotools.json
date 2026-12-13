@@ -7,21 +7,21 @@
     ],
     "credit": [
         {
-            "name": "Ahlam Mentag",
+            "name": "Adriaan Sticker",
             "typeEntity": "Person",
             "typeRole": [
                 "Contributor"
             ]
         },
         {
-            "name": "Guillaume Deflandre",
+            "name": "Adriano Rutz",
             "typeEntity": "Person",
             "typeRole": [
-                "Contributor"
+                "Developer"
             ]
         },
         {
-            "name": "Jan Stanstrup",
+            "name": "Gabriele Tomè",
             "typeEntity": "Person",
             "typeRole": [
                 "Contributor"
@@ -32,6 +32,13 @@
             "typeEntity": "Person",
             "typeRole": [
                 "Developer"
+            ]
+        },
+        {
+            "name": "Josep Maria Badia Aparicio",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
             ]
         },
         {
@@ -49,7 +56,14 @@
             ]
         },
         {
-            "name": "Nir Shahaf",
+            "name": "Michael Witting",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
+            "name": "Muyao Xi",
             "typeEntity": "Person",
             "typeRole": [
                 "Contributor"
@@ -70,10 +84,38 @@
             ]
         },
         {
+            "name": "Roger Gine Bertomeu",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
+            "name": "Samuel Wieczorek",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
             "name": "Sebastian Gibb",
             "typeEntity": "Person",
             "typeRole": [
                 "Developer"
+            ]
+        },
+        {
+            "name": "Sigurdur Smarason",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
+            ]
+        },
+        {
+            "name": "Thomas Naake",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Contributor"
             ]
         }
     ],
@@ -83,23 +125,23 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/Spectra"
+            "url": "https://bioconductor.org/packages/MsCoreUtils"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/RforMassSpectrometry/Spectra"
+            "url": "https://github.com/RforMassSpectrometry/MsCoreUtils"
         }
     ],
     "editPermission": {
         "type": "private"
     },
-    "homepage": "https://bioconductor.org/packages/Spectra",
+    "homepage": "https://bioconductor.org/packages/MsCoreUtils",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-12-06T01:36:39.915800Z",
+    "lastUpdate": "2026-12-13T01:49:06.616508Z",
     "license": "Artistic-2.0",
     "name": "MetaboAnnotation",
     "operatingSystem": [
@@ -155,33 +197,6 @@
             },
             "pmcid": "PMC8878271",
             "pmid": "35208247"
-        },
-        {
-            "doi": "10.1007/978-1-0716-5519-1_3",
-            "metadata": {
-                "abstract": "We present the Spectra software, an R/Bioconductor package, defining an efficient infrastructure for storing, handling, and visualizing mass spectrometry data. We describe how Spectra adapts to different data types, sizes, and use cases, addressing scalability while keeping a consistent user interface. We also demonstrate how it can integrate with third-party Python tools and follow modern tidyomics principles, seamlessly integrating with more general tidy data science tools.",
-                "authors": [
-                    {
-                        "name": "De Graeve M"
-                    },
-                    {
-                        "name": "Gatto L"
-                    },
-                    {
-                        "name": "Gibb S"
-                    },
-                    {
-                        "name": "Louail P"
-                    },
-                    {
-                        "name": "Rainer J"
-                    }
-                ],
-                "date": "2027-01-01T00:00:00Z",
-                "journal": "Methods in molecular biology (Clifton, N.J.)",
-                "title": "An Open Infrastructure for Mass Spectrometry Data in R."
-            },
-            "pmid": "42878754"
         }
     ],
     "toolType": [
@@ -189,6 +204,6 @@
         "Library"
     ],
     "version": [
-        "1.24.0"
+        "1.26.0"
     ]
 }

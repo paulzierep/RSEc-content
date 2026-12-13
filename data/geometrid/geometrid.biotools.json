@@ -7,6 +7,13 @@
     ],
     "credit": [
         {
+            "name": "Haibo Liu",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        },
+        {
             "name": "Jianhong Ou",
             "typeEntity": "Person",
             "typeRole": [
@@ -15,10 +22,23 @@
             ]
         },
         {
-            "name": "Kenneth Poss",
+            "name": "Lihua Julie Zhu",
             "typeEntity": "Person",
             "typeRole": [
-                "Contributor",
+                "Developer"
+            ]
+        },
+        {
+            "name": "Michael R. Green",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        },
+        {
+            "name": "Sungmi M. Park",
+            "typeEntity": "Person",
+            "typeRole": [
                 "Developer"
             ]
         }
@@ -29,13 +49,13 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/geomeTriD"
+            "url": "https://bioconductor.org/packages/InPAS"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://github.com/jianhong/geomeTriD"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/InPAS_2.22.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -59,35 +79,15 @@
             ]
         }
     ],
-    "homepage": "https://bioconductor.org/packages/geomeTriD",
+    "homepage": "https://bioconductor.org/packages/InPAS",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-12-06T01:50:31.869453Z",
-    "license": "MIT",
+    "lastUpdate": "2026-12-13T02:00:15.098224Z",
+    "license": "GPL-2.0-or-later",
     "name": "geomeTriD",
     "owner": "pub2tools2024",
     "publication": [
-        {
-            "doi": "10.1093/bioadv/vbaf299",
-            "metadata": {
-                "abstract": "<h4>Motivation</h4>The three-dimensional organization of the genome plays a critical role in regulating gene expression by shaping the spatial and temporal interactions between regulatory elements. High-throughput chromosome conformation capture (Hi-C) technologies, along with immunoprecipitation- or chromatin accessibility-based chromatin architecture mapping methods, enable the measurement of chromatin dynamics at both bulk and single-cell levels. However, effectively exploring and comparing chromatin structures remains challenging, particularly when integrating multiple layers of genomic annotation or comparing structural dynamics across conditions. While several tools support interactive 3D genome visualization, few provide a flexible, R-integrated framework that supports custom annotations, side-by-side comparison of multiple stages or conditions, and deployment in Shiny applications.<h4>Results</h4>To address this need, we have developed geomeTriD, an R/Bioconductor package that enables interactive visualization of chromatin structures using three.js, supports multi-layer annotation, allows parallel comparison of two chromatin states, and is compatible with Shiny-based analysis workflows. As multi-omic and spatial genomic datasets grow in complexity, GeomeTriD will facilitate the reconstruction and comparison of 3D genome structures across conditions, linking chromatin architecture to gene regulation, epigenetic states, and cell-state transitions.<h4>Availability and implementation</h4>geomeTriD is freely available at https://bioconductor.org/packages/geomeTriD.",
-                "authors": [
-                    {
-                        "name": "Ou J"
-                    },
-                    {
-                        "name": "Poss KD"
-                    }
-                ],
-                "citationCount": 1,
-                "date": "2025-01-01T00:00:00Z",
-                "journal": "Bioinformatics advances",
-                "title": "geomeTriD: a Bioconductor package for interactive and integrative visualization of 3D structural model with multi-omics data."
-            },
-            "pmcid": "PMC12702139",
-            "pmid": "41399633"
-        },
         {
             "doi": "10.31083/j.fbs1604021",
             "metadata": {
@@ -139,6 +139,6 @@
         }
     ],
     "version": [
-        "1.8.0"
+        "2.22.0"
     ]
 }

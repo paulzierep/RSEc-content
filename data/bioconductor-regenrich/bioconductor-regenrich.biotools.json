@@ -34,7 +34,7 @@
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/RegEnrich_1.22.2.tar.gz"
+            "url": "https://bioconductor.org/packages/release/bioc/src/contrib/RegEnrich_1.24.0.tar.gz"
         }
     ],
     "editPermission": {
@@ -44,7 +44,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-11-29T02:28:15.052683Z",
+    "lastUpdate": "2026-12-13T01:51:25.823749Z",
     "license": "GPL-2.0-or-later",
     "name": "RegEnrich",
     "operatingSystem": [

@@ -59,7 +59,7 @@
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-12-06T01:33:01.344139Z",
+    "lastUpdate": "2026-12-13T01:46:30.437403Z",
     "license": "GPL-3.0-or-later",
     "name": "ECLIPSE",
     "operatingSystem": [
@@ -114,6 +114,6 @@
         "Library"
     ],
     "version": [
-        "1.0.0"
+        "1.0.1"
     ]
 }

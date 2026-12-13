@@ -7,10 +7,32 @@
     ],
     "credit": [
         {
-            "name": "Belgium."
+            "name": "Belgium"
         },
         {
-            "name": "Sara Aibar"
+            "name": "Laboratory of Computational Biology. VIB-KU Leuven Center for Brain & Disease Research. Leuven"
+        },
+        {
+            "name": "Gert Hulselmans",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer",
+                "Maintainer"
+            ]
+        },
+        {
+            "name": "Sara Aibar",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
+        },
+        {
+            "name": "Stein Aerts",
+            "typeEntity": "Person",
+            "typeRole": [
+                "Developer"
+            ]
         }
     ],
     "description": "This package implements the GENIE3 algorithm for inferring gene regulatory networks from expression data.",
@@ -19,7 +41,7 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/AUCell"
+            "url": "https://bioconductor.org/packages/RcisTarget"
         }
     ],
     "download": [
@@ -57,11 +79,11 @@
             ]
         }
     ],
-    "homepage": "https://bioconductor.org/packages/AUCell",
+    "homepage": "https://bioconductor.org/packages/RcisTarget",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-12-06T01:28:04.853787Z",
+    "lastUpdate": "2026-12-13T01:43:22.051000Z",
     "license": "GPL-3.0",
     "link": [
         {
@@ -157,6 +179,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.36.0"
+        "1.34.0"
     ]
 }

@@ -7,20 +7,6 @@
     ],
     "credit": [
         {
-            "name": "Fedor Bezrukov",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Contributor"
-            ]
-        },
-        {
-            "name": "Halimat C. Atanda",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Contributor"
-            ]
-        },
-        {
             "name": "Hervé Pagès",
             "typeEntity": "Person",
             "typeRole": [
@@ -29,21 +15,14 @@
             ]
         },
         {
-            "name": "Martin Morgan",
+            "name": "Michael Lawrence",
             "typeEntity": "Person",
             "typeRole": [
                 "Developer"
             ]
         },
         {
-            "name": "Robert Castelo",
-            "typeEntity": "Person",
-            "typeRole": [
-                "Contributor"
-            ]
-        },
-        {
-            "name": "Valerie Obenchain",
+            "name": "Patrick Aboyoun",
             "typeEntity": "Person",
             "typeRole": [
                 "Developer"
@@ -56,13 +35,13 @@
             "type": [
                 "User manual"
             ],
-            "url": "https://bioconductor.org/packages/GenomicAlignments"
+            "url": "https://bioconductor.org/packages/IRanges"
         }
     ],
     "download": [
         {
             "type": "Source code",
-            "url": "https://bioconductor.org/packages/GenomicAlignments"
+            "url": "https://bioconductor.org/packages/IRanges"
         }
     ],
     "editPermission": {
@@ -162,11 +141,11 @@
             ]
         }
     ],
-    "homepage": "https://bioconductor.org/packages/GenomicAlignments",
+    "homepage": "https://bioconductor.org/packages/IRanges",
     "language": [
         "R"
     ],
-    "lastUpdate": "2026-12-06T01:50:11.333951Z",
+    "lastUpdate": "2026-12-13T01:59:16.520532Z",
     "license": "Artistic-2.0",
     "name": "GenomicAlignments",
     "operatingSystem": [
@@ -227,6 +206,6 @@
     ],
     "validated": 1,
     "version": [
-        "1.50.0"
+        "2.48.0"
     ]
 }
