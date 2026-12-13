@@ -36,10 +36,10 @@
     "@id": "http://edamontology.org/topic__R9Cmje2ZUXyDW6aQAvFhwSM"
   },
   "http://schema.org/citation": [
+    "TReMAP: Automatic 3D Neuron Reconstruction Based on Tracing, Reverse Mapping and Assembling of 2D Projections",
     {
       "@id": "https://doi.org/10.1007/s12021-015-9278-1"
-    },
-    "TReMAP: Automatic 3D Neuron Reconstruction Based on Tracing, Reverse Mapping and Assembling of 2D Projections"
+    }
   ],
   "http://schema.org/dateCreated": "2017-09-12T00:57:12+00:00",
   "http://schema.org/dateModified": "2018-04-11T10:38:22+00:00",
@@ -49,10 +49,10 @@
       "@id": "http://edamontology.org/operation__R9Qf06vxvFj2UbAk7pW3IMG"
     },
     {
-      "@id": "http://edamontology.org/operation_Image_thresholding"
+      "@id": "http://edamontology.org/operation_Neuron_image_analysis"
     },
     {
-      "@id": "http://edamontology.org/operation_Neuron_image_analysis"
+      "@id": "http://edamontology.org/operation_Image_thresholding"
     }
   ],
   "http://schema.org/license": "MIT License",

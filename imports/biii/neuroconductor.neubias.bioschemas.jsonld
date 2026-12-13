@@ -49,13 +49,13 @@
   },
   "http://schema.org/name": "Neuroconductor",
   "http://schema.org/publisher": [
-    "Adi Gherman",
-    "Brian Caffo",
-    "Ciprian Crainiceanu",
     "Brandon Whitcher",
-    "Brian Avants",
     "Muschelli  John",
-    "Jean-Philippe Fortin"
+    "Brian Avants",
+    "Ciprian Crainiceanu",
+    "Brian Caffo",
+    "Jean-Philippe Fortin",
+    "Adi Gherman"
   ],
   "http://schema.org/softwareRequirements": {
     "@id": "http://biii.eu/node/1284"

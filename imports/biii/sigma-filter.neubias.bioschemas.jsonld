@@ -39,9 +39,6 @@
   "http://schema.org/dateModified": "2019-10-17T09:03:07+00:00",
   "http://schema.org/featureList": [
     {
-      "@id": "http://edamontology.org/operation__RDyyXyhf1oHK93opXhEnRND"
-    },
-    {
       "@id": "http://edamontology.org/operation_Image_enhancement"
     },
     {
@@ -49,6 +46,9 @@
     },
     {
       "@id": "http://edamontology.org/operation_Image_smoothing"
+    },
+    {
+      "@id": "http://edamontology.org/operation__RDyyXyhf1oHK93opXhEnRND"
     }
   ],
   "http://schema.org/name": "Sigma Filter",

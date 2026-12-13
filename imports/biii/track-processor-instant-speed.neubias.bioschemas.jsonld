@@ -56,6 +56,9 @@
   "http://schema.org/publisher": "Fabrice de Chaumont",
   "http://schema.org/softwareRequirements": [
     {
+      "@id": "http://biii.eu/node/861"
+    },
+    {
       "@id": "http://biii.eu/node/741"
     },
     {
@@ -63,9 +66,6 @@
     },
     {
       "@id": "http://biii.eu/node/736"
-    },
-    {
-      "@id": "http://biii.eu/node/861"
     }
   ]
 }
