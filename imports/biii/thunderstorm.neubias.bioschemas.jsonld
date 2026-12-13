@@ -54,11 +54,11 @@
   "http://schema.org/license": "GPL",
   "http://schema.org/name": "ThunderSTORM",
   "http://schema.org/publisher": [
-    "P. Krízek",
     "M. Ovesný",
+    "Z. vindrych",
+    "P. Krízek",
     "J. Borkovec",
-    "G. M. Hagen",
-    "Z. vindrych"
+    "G. M. Hagen"
   ],
   "http://schema.org/softwareRequirements": {
     "@id": "http://biii.eu/node/38"

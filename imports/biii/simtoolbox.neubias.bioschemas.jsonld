@@ -58,10 +58,10 @@
   "http://schema.org/license": "GPL",
   "http://schema.org/name": "SIMToolbox",
   "http://schema.org/publisher": [
-    "Lukes Tomás ",
-    "Fliegel Karel ",
     "Ovesný Martin",
-    "Hagen Guy M. ",
-    "Krizek Pavel"
+    "Fliegel Karel ",
+    "Lukes Tomás ",
+    "Krizek Pavel",
+    "Hagen Guy M. "
   ]
 }

@@ -57,14 +57,14 @@
   ],
   "http://schema.org/name": "Adiposoft",
   "http://schema.org/publisher": [
-    "Javier Campión",
-    "Carlos Ortiz-de-Solórzano",
-    "Noemí Boqué",
-    "Arrate Muñoz-Barrutia",
     "Miguel Galarraga",
-    "José Alfredo Martínez",
     "Fermín Milagro",
-    "Haritz Moreno"
+    "José Alfredo Martínez",
+    "Carlos Ortiz-de-Solórzano",
+    "Javier Campión",
+    "Haritz Moreno",
+    "Noemí Boqué",
+    "Arrate Muñoz-Barrutia"
   ],
   "http://schema.org/softwareRequirements": {
     "@id": "http://biii.eu/node/38"
