@@ -50,15 +50,15 @@
   "http://schema.org/license": "GPL 3",
   "http://schema.org/name": "DeconvolutionLab2",
   "http://schema.org/publisher": [
-    "Unser, Michael",
-    "Guiet, Romain ",
+    "Soulez, Ferréol ",
     "Seitz, Arne ",
     "Schmit, Guillaume ",
-    "Sage, Daniel ",
-    "Vonesch, Cédric",
-    "Soulez, Ferréol ",
     "Fortun, Denis ",
-    "Donati, Lauréne "
+    "Sage, Daniel ",
+    "Donati, Lauréne ",
+    "Unser, Michael",
+    "Guiet, Romain ",
+    "Vonesch, Cédric"
   ],
   "http://schema.org/softwareRequirements": {
     "@id": "http://biii.eu/node/38"

@@ -34,10 +34,10 @@
   "@type": "http://schema.org/SoftwareApplication",
   "http://schema.org/applicationSubCategory": [
     {
-      "@id": "http://edamontology.org/topic__RL4rPCXlIu9uzNrGcbcSNp"
+      "@id": "http://edamontology.org/topic_Light-sheet_microscopy"
     },
     {
-      "@id": "http://edamontology.org/topic_Light-sheet_microscopy"
+      "@id": "http://edamontology.org/topic__RL4rPCXlIu9uzNrGcbcSNp"
     },
     {
       "@id": "http://edamontology.org/topic__RBDp7HwdUBEjpS6PRjYfV2V"
@@ -57,13 +57,13 @@
   },
   "http://schema.org/name": "3D cell tracking using Gaussian Mixture Model (TGMM)",
   "http://schema.org/publisher": [
-    "Amat Fernando",
-    "Branson Kristin",
-    "Wan Yinan",
     "Keller J Philipp",
-    "Mossing P Daniel",
-    "Myers W Eugene",
     "McDole Katie",
-    "Lemon William"
+    "Wan Yinan",
+    "Myers W Eugene",
+    "Lemon William",
+    "Mossing P Daniel",
+    "Amat Fernando",
+    "Branson Kristin"
   ]
 }

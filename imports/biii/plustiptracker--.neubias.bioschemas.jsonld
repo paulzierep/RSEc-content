@@ -50,25 +50,25 @@
   "http://schema.org/license": "GPLv3",
   "http://schema.org/name": "plusTipTracker  ",
   "http://schema.org/publisher": [
-    "Alexandre Matova",
-    "Kathryn T. Applegate",
-    "Maria H. Bagonis",
     "Sebastien Besson",
+    "Maria H. Bagonis",
     "Gaudenz Danuser",
-    "Khuloud Jaqaman"
+    "Alexandre Matova",
+    "Khuloud Jaqaman",
+    "Kathryn T. Applegate"
   ],
   "http://schema.org/softwareRequirements": [
     {
-      "@id": "http://biii.eu/node/1290"
-    },
-    {
-      "@id": "http://biii.eu/node/1289"
+      "@id": "http://biii.eu/node/89"
     },
     {
       "@id": "http://biii.eu/node/101"
     },
     {
-      "@id": "http://biii.eu/node/89"
+      "@id": "http://biii.eu/node/1289"
+    },
+    {
+      "@id": "http://biii.eu/node/1290"
     },
     {
       "@id": "http://biii.eu/node/1300"

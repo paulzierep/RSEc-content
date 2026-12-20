@@ -44,8 +44,8 @@
   "http://schema.org/name": "3D Generalized Riesz-Wavelet Toolbox for Matlab",
   "http://schema.org/publisher": [
     "Michael Unser",
-    "Dimitri Van De Ville",
-    "Nicolas Chenouard"
+    "Nicolas Chenouard",
+    "Dimitri Van De Ville"
   ],
   "http://schema.org/softwareRequirements": {
     "@id": "http://biii.eu/node/101"
