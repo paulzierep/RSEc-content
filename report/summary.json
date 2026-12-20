@@ -5,7 +5,7 @@
         "bio.tools",
         "OEB Metrics"
       ],
-      "tools": 30269
+      "tools": 30298
     },
     {
       "sources": [
@@ -20,7 +20,7 @@
         "OEB Metrics",
         "Bioconductor"
       ],
-      "tools": 1415
+      "tools": 1417
     },
     {
       "sources": [
@@ -32,7 +32,7 @@
       "sources": [
         "bio.tools"
       ],
-      "tools": 721
+      "tools": 715
     },
     {
       "sources": [
@@ -40,7 +40,7 @@
         "OEB Metrics",
         "BioContainers"
       ],
-      "tools": 663
+      "tools": 672
     },
     {
       "sources": [
@@ -67,7 +67,7 @@
         "BioContainers",
         "Bioconda"
       ],
-      "tools": 259
+      "tools": 267
     },
     {
       "sources": [
@@ -75,15 +75,15 @@
         "OEB Metrics",
         "Bioconda"
       ],
-      "tools": 210
+      "tools": 215
     },
     {
       "sources": [
         "bio.tools",
         "OEB Metrics",
-        "Galaxy"
+        "WorkflowHub"
       ],
-      "tools": 90
+      "tools": 84
     },
     {
       "sources": [
@@ -92,13 +92,13 @@
         "BioContainers",
         "Debian Med"
       ],
-      "tools": 85
+      "tools": 84
     },
     {
       "sources": [
         "bio.tools",
         "OEB Metrics",
-        "WorkflowHub"
+        "Galaxy"
       ],
       "tools": 81
     },
@@ -109,7 +109,7 @@
         "BioContainers",
         "Galaxy"
       ],
-      "tools": 71
+      "tools": 62
     },
     {
       "sources": [
@@ -120,7 +120,7 @@
         "Galaxy",
         "WorkflowHub"
       ],
-      "tools": 57
+      "tools": 54
     },
     {
       "sources": [
@@ -129,7 +129,7 @@
         "Galaxy",
         "WorkflowHub"
       ],
-      "tools": 56
+      "tools": 53
     },
     {
       "sources": [
@@ -141,12 +141,14 @@
         "Debian Med",
         "WorkflowHub"
       ],
-      "tools": 50
+      "tools": 47
     },
     {
       "sources": [
         "bio.tools",
         "OEB Metrics",
+        "BioContainers",
+        "Bioconda",
         "Debian Med"
       ],
       "tools": 46
@@ -155,31 +157,9 @@
       "sources": [
         "bio.tools",
         "OEB Metrics",
-        "BioContainers",
-        "Bioconda",
         "Debian Med"
       ],
-      "tools": 45
-    },
-    {
-      "sources": [
-        "bio.tools",
-        "OEB Metrics",
-        "BioContainers",
-        "Bioconda",
-        "Galaxy"
-      ],
-      "tools": 42
-    },
-    {
-      "sources": [
-        "bio.tools",
-        "OEB Metrics",
-        "BioContainers",
-        "Galaxy",
-        "WorkflowHub"
-      ],
-      "tools": 41
+      "tools": 46
     },
     {
       "sources": [
@@ -202,9 +182,22 @@
     {
       "sources": [
         "bio.tools",
-        "Bioconductor"
+        "OEB Metrics",
+        "BioContainers",
+        "Galaxy",
+        "WorkflowHub"
       ],
-      "tools": 32
+      "tools": 37
+    },
+    {
+      "sources": [
+        "bio.tools",
+        "OEB Metrics",
+        "BioContainers",
+        "Bioconda",
+        "Galaxy"
+      ],
+      "tools": 34
     },
     {
       "sources": [
@@ -213,7 +206,14 @@
         "BioContainers",
         "WorkflowHub"
       ],
-      "tools": 29
+      "tools": 33
+    },
+    {
+      "sources": [
+        "bio.tools",
+        "Bioconductor"
+      ],
+      "tools": 31
     },
     {
       "sources": [
@@ -229,12 +229,19 @@
     {
       "sources": [
         "bio.tools",
+        "Galaxy"
+      ],
+      "tools": 24
+    },
+    {
+      "sources": [
+        "bio.tools",
         "OEB Metrics",
         "Bioconda",
         "Galaxy",
         "WorkflowHub"
       ],
-      "tools": 23
+      "tools": 21
     },
     {
       "sources": [
@@ -243,14 +250,17 @@
         "Bioconda",
         "Galaxy"
       ],
-      "tools": 23
+      "tools": 20
     },
     {
       "sources": [
         "bio.tools",
-        "Galaxy"
+        "OEB Metrics",
+        "BioContainers",
+        "Bioconda",
+        "WorkflowHub"
       ],
-      "tools": 23
+      "tools": 16
     },
     {
       "sources": [
@@ -262,20 +272,9 @@
     },
     {
       "sources": [
-        "OEB Metrics",
-        "Bioconductor"
+        "OEB Metrics"
       ],
-      "tools": 14
-    },
-    {
-      "sources": [
-        "bio.tools",
-        "OEB Metrics",
-        "BioContainers",
-        "Bioconda",
-        "WorkflowHub"
-      ],
-      "tools": 13
+      "tools": 16
     },
     {
       "sources": [
@@ -286,13 +285,21 @@
         "Debian Med",
         "WorkflowHub"
       ],
-      "tools": 12
+      "tools": 14
     },
     {
       "sources": [
-        "OEB Metrics"
+        "OEB Metrics",
+        "Bioconductor"
       ],
-      "tools": 11
+      "tools": 14
+    },
+    {
+      "sources": [
+        "bio.tools",
+        "WorkflowHub"
+      ],
+      "tools": 10
     },
     {
       "sources": [
@@ -300,6 +307,16 @@
         "OEB Metrics",
         "Bioconda",
         "WorkflowHub"
+      ],
+      "tools": 10
+    },
+    {
+      "sources": [
+        "bio.tools",
+        "OEB Metrics",
+        "Bioconductor",
+        "Bioconda",
+        "Galaxy"
       ],
       "tools": 9
     },
@@ -323,23 +340,6 @@
         "OEB Metrics",
         "Bioconductor",
         "Bioconda",
-        "Galaxy"
-      ],
-      "tools": 9
-    },
-    {
-      "sources": [
-        "bio.tools",
-        "WorkflowHub"
-      ],
-      "tools": 8
-    },
-    {
-      "sources": [
-        "bio.tools",
-        "OEB Metrics",
-        "Bioconductor",
-        "Bioconda",
         "Galaxy",
         "Debian Med",
         "WorkflowHub"
@@ -352,14 +352,6 @@
         "OEB Metrics",
         "Bioconductor",
         "Galaxy"
-      ],
-      "tools": 8
-    },
-    {
-      "sources": [
-        "bio.tools",
-        "Galaxy",
-        "WorkflowHub"
       ],
       "tools": 7
     },
@@ -368,6 +360,27 @@
         "bio.tools",
         "OEB Metrics",
         "BioContainers",
+        "Debian Med",
+        "WorkflowHub"
+      ],
+      "tools": 7
+    },
+    {
+      "sources": [
+        "bio.tools",
+        "OEB Metrics",
+        "Bioconductor",
+        "Bioconda",
+        "Galaxy",
+        "WorkflowHub"
+      ],
+      "tools": 6
+    },
+    {
+      "sources": [
+        "bio.tools",
+        "OEB Metrics",
+        "BioContainers",
         "Galaxy",
         "Debian Med"
       ],
@@ -379,17 +392,6 @@
         "OEB Metrics",
         "Bioconductor",
         "Bioconda",
-        "Galaxy",
-        "WorkflowHub"
-      ],
-      "tools": 6
-    },
-    {
-      "sources": [
-        "bio.tools",
-        "OEB Metrics",
-        "BioContainers",
-        "Debian Med",
         "WorkflowHub"
       ],
       "tools": 5
@@ -398,18 +400,15 @@
       "sources": [
         "bio.tools",
         "OEB Metrics",
-        "Bioconductor",
         "Bioconda",
-        "WorkflowHub"
+        "Debian Med"
       ],
-      "tools": 5
+      "tools": 4
     },
     {
       "sources": [
         "bio.tools",
         "OEB Metrics",
-        "BioContainers",
-        "Galaxy",
         "Debian Med",
         "WorkflowHub"
       ],
@@ -426,11 +425,35 @@
     {
       "sources": [
         "bio.tools",
-        "OEB Metrics",
-        "Bioconda",
-        "Debian Med"
+        "Galaxy",
+        "WorkflowHub"
       ],
       "tools": 4
+    },
+    {
+      "sources": [
+        "bio.tools",
+        "OEB Metrics",
+        "Bioconductor",
+        "Debian Med"
+      ],
+      "tools": 3
+    },
+    {
+      "sources": [
+        "bio.tools",
+        "OEB Metrics",
+        "Bioconductor",
+        "WorkflowHub"
+      ],
+      "tools": 3
+    },
+    {
+      "sources": [
+        "bio.tools",
+        "Bioconda"
+      ],
+      "tools": 3
     },
     {
       "sources": [
@@ -442,62 +465,19 @@
     {
       "sources": [
         "bio.tools",
-        "Bioconda"
-      ],
-      "tools": 3
-    },
-    {
-      "sources": [
-        "bio.tools",
         "OEB Metrics",
+        "BioContainers",
+        "Galaxy",
         "Debian Med",
         "WorkflowHub"
       ],
-      "tools": 3
-    },
-    {
-      "sources": [
-        "bio.tools",
-        "OEB Metrics",
-        "Bioconductor",
-        "Debian Med"
-      ],
-      "tools": 3
-    },
-    {
-      "sources": [
-        "bio.tools",
-        "OEB Metrics",
-        "Bioconductor",
-        "WorkflowHub"
-      ],
-      "tools": 3
+      "tools": 2
     },
     {
       "sources": [
         "bio.tools",
         "OEB Metrics",
         "Bioconda",
-        "Galaxy",
-        "Debian Med",
-        "WorkflowHub"
-      ],
-      "tools": 2
-    },
-    {
-      "sources": [
-        "bio.tools",
-        "OEB Metrics",
-        "Bioconductor",
-        "Galaxy",
-        "WorkflowHub"
-      ],
-      "tools": 2
-    },
-    {
-      "sources": [
-        "bio.tools",
-        "OEB Metrics",
         "Galaxy",
         "Debian Med",
         "WorkflowHub"
@@ -517,27 +497,13 @@
     },
     {
       "sources": [
-        "BioContainers",
-        "Bioconductor"
-      ],
-      "tools": 1
-    },
-    {
-      "sources": [
-        "OEB Metrics",
-        "Galaxy"
-      ],
-      "tools": 1
-    },
-    {
-      "sources": [
         "bio.tools",
         "OEB Metrics",
-        "BioContainers",
         "Bioconductor",
-        "Galaxy"
+        "Galaxy",
+        "WorkflowHub"
       ],
-      "tools": 1
+      "tools": 2
     },
     {
       "sources": [
@@ -552,6 +518,24 @@
         "Bioconda",
         "Galaxy",
         "Debian Med"
+      ],
+      "tools": 1
+    },
+    {
+      "sources": [
+        "bio.tools",
+        "OEB Metrics",
+        "Galaxy",
+        "Debian Med",
+        "WorkflowHub"
+      ],
+      "tools": 1
+    },
+    {
+      "sources": [
+        "bio.tools",
+        "BioContainers",
+        "Bioconductor"
       ],
       "tools": 1
     },
@@ -564,7 +548,31 @@
     },
     {
       "sources": [
+        "OEB Metrics",
+        "BioContainers",
+        "Debian Med"
+      ],
+      "tools": 1
+    },
+    {
+      "sources": [
+        "OEB Metrics",
+        "Galaxy"
+      ],
+      "tools": 1
+    },
+    {
+      "sources": [
         "bio.tools",
+        "OEB Metrics",
+        "BioContainers",
+        "Bioconductor",
+        "Galaxy"
+      ],
+      "tools": 1
+    },
+    {
+      "sources": [
         "BioContainers",
         "Bioconductor"
       ],
@@ -619,7 +627,7 @@
         "*.biocontainers.yaml",
         "biocontainers.yaml"
       ],
-      "share": 0.2111,
+      "share": 0.211,
       "tools": 9042
     },
     "Bioconda": {
@@ -628,13 +636,13 @@
         "*.bioconda.yaml"
       ],
       "share": 0.036,
-      "tools": 1540
+      "tools": 1541
     },
     "Bioconductor": {
       "patterns": [
         "*.bioconductor.json"
       ],
-      "share": 0.0607,
+      "share": 0.0606,
       "tools": 2598
     },
     "Debian Med": {
@@ -648,40 +656,40 @@
       "patterns": [
         "*.galaxy.json"
       ],
-      "share": 0.0132,
-      "tools": 566
+      "share": 0.012,
+      "tools": 516
     },
     "OEB Metrics": {
       "patterns": [
         "*.oeb.metrics.json"
       ],
-      "share": 0.9579,
-      "tools": 41032
+      "share": 0.9581,
+      "tools": 41059
     },
     "WorkflowHub": {
       "patterns": [
         "*.workflowhub.json"
       ],
-      "share": 0.01,
-      "tools": 427
+      "share": 0.0099,
+      "tools": 424
     },
     "bio.tools": {
       "patterns": [
         "*.biotools.json"
       ],
       "share": 0.8301,
-      "tools": 35559
+      "tools": 35573
     }
   },
   "sources_per_tool": {
     "0": 9,
-    "1": 1725,
-    "2": 36546,
-    "3": 2570,
-    "4": 1571,
-    "5": 245,
-    "6": 110,
-    "7": 59
+    "1": 1724,
+    "2": 36577,
+    "3": 2578,
+    "4": 1568,
+    "5": 236,
+    "6": 107,
+    "7": 56
   },
-  "tools_total": 42835
+  "tools_total": 42855
 }

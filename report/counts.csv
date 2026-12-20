@@ -1,10 +1,10 @@
 source,tools,share
-bio.tools,35559,0.8301
-OEB Metrics,41032,0.9579
-BioContainers,9042,0.2111
-Bioconductor,2598,0.0607
-Bioconda,1540,0.0360
+bio.tools,35573,0.8301
+OEB Metrics,41059,0.9581
+BioContainers,9042,0.2110
+Bioconductor,2598,0.0606
+Bioconda,1541,0.0360
 BIII,0,0.0000
-Galaxy,566,0.0132
+Galaxy,516,0.0120
 Debian Med,345,0.0081
-WorkflowHub,427,0.0100
+WorkflowHub,424,0.0099
