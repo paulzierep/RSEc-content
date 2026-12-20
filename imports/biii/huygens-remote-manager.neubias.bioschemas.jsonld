@@ -50,13 +50,13 @@
   "http://schema.org/name": "Huygens Remote Manager",
   "http://schema.org/publisher": [
     "Torsten Stöter",
+    "Niko Ehrenfeuchter",
+    "José Viña",
     "Olivier Burri",
     "Volker Baecker",
-    "Niko Ehrenfeuchter",
-    " Alessandra Griffa",
-    "José Viña",
-    "Asheesh Gulati",
     "Daniel Sevilla",
-    "Aaron Ponti"
+    "Aaron Ponti",
+    "Asheesh Gulati",
+    " Alessandra Griffa"
   ]
 }

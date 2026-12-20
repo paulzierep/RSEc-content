@@ -50,8 +50,8 @@
   "http://schema.org/license": "GPLv3",
   "http://schema.org/name": "Anisotropic Diffusion 2D",
   "http://schema.org/publisher": [
-    "Jiri Janacek",
     "Vladimir Pilny",
+    "Jiri Janacek",
     "Johannes Schindelin"
   ],
   "http://schema.org/softwareRequirements": {

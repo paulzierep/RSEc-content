@@ -48,8 +48,8 @@
   "http://schema.org/name": "Active Contours",
   "http://schema.org/publisher": [
     "Vannary",
-    "Dufour Alexandre",
     "Dallongeville Stephane ",
+    "Dufour Alexandre",
     "González Obando Daniel Felipe "
   ],
   "http://schema.org/softwareRequirements": {

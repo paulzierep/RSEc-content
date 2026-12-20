@@ -54,10 +54,10 @@
   },
   "http://schema.org/name": "Fractional Splines Wavelets",
   "http://schema.org/publisher": [
-    "Unser, Michael",
     "Sage, Daniel",
-    "Van De Ville, Dimitri",
-    "Blu, Thierry "
+    "Unser, Michael",
+    "Blu, Thierry ",
+    "Van De Ville, Dimitri"
   ],
   "http://schema.org/softwareRequirements": [
     {

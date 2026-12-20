@@ -59,9 +59,9 @@
   ],
   "http://schema.org/name": "SOAX",
   "http://schema.org/publisher": [
-    "Xiaolei Huang",
+    "Ting Xu ",
     "Dimitrios Vavylonis",
-    "Ting Xu "
+    "Xiaolei Huang"
   ],
   "http://schema.org/softwareRequirements": {
     "@id": "http://biii.eu/node/517"

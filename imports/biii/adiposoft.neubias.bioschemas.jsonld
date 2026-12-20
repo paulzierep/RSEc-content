@@ -49,22 +49,22 @@
       "@id": "http://edamontology.org/operation_Cell_segmentation"
     },
     {
-      "@id": "http://edamontology.org/operation_Watershed"
+      "@id": "http://edamontology.org/operation_Image_thresholding"
     },
     {
-      "@id": "http://edamontology.org/operation_Image_thresholding"
+      "@id": "http://edamontology.org/operation_Watershed"
     }
   ],
   "http://schema.org/name": "Adiposoft",
   "http://schema.org/publisher": [
+    "Noemí Boqué",
+    "Haritz Moreno",
     "Miguel Galarraga",
+    "Arrate Muñoz-Barrutia",
     "Fermín Milagro",
-    "José Alfredo Martínez",
     "Carlos Ortiz-de-Solórzano",
     "Javier Campión",
-    "Haritz Moreno",
-    "Noemí Boqué",
-    "Arrate Muñoz-Barrutia"
+    "José Alfredo Martínez"
   ],
   "http://schema.org/softwareRequirements": {
     "@id": "http://biii.eu/node/38"

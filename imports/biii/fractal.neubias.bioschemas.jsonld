@@ -37,10 +37,10 @@
       "@id": "http://edamontology.org/topic__RBDp7HwdUBEjpS6PRjYfV2V"
     },
     {
-      "@id": "http://edamontology.org/topic_High_content_screening"
+      "@id": "http://edamontology.org/topic_3474"
     },
     {
-      "@id": "http://edamontology.org/topic_3474"
+      "@id": "http://edamontology.org/topic_High_content_screening"
     }
   ],
   "http://schema.org/dateCreated": "2023-04-29T07:48:41+00:00",
@@ -51,10 +51,10 @@
       "@id": "http://edamontology.org/operation_Illumination_correction"
     },
     {
-      "@id": "http://edamontology.org/operation_2409"
+      "@id": "http://edamontology.org/operation_3443"
     },
     {
-      "@id": "http://edamontology.org/operation_3443"
+      "@id": "http://edamontology.org/operation_2409"
     },
     {
       "@id": "http://edamontology.org/operation_0337"
@@ -68,9 +68,9 @@
   "http://schema.org/publisher": [
     "Marco Franzon",
     "Jacopo Nespolo",
-    "Gustavo de Medeiros",
-    "Prisca Liberali",
     "Tommaso Comparin",
-    "Joel Lüthi"
+    "Joel Lüthi",
+    "Prisca Liberali",
+    "Gustavo de Medeiros"
   ]
 }
