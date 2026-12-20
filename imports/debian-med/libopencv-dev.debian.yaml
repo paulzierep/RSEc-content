@@ -17,8 +17,8 @@ tags:
 - tag: devel::library
 - tag: role::devel-lib
 popcon:
-- insts: 2868
-  nofiles: 2
-  olde: 2184
-  recent: 428
-  vote: 254
+- insts: 2856
+  nofiles: 1
+  olde: 2117
+  recent: 481
+  vote: 257

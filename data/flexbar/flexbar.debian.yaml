@@ -22,6 +22,6 @@ bib:
   value: 10.3390/biology1030895
 popcon:
 - insts: 135
-  olde: 104
-  recent: 25
-  vote: 6
+  olde: 100
+  recent: 26
+  vote: 9

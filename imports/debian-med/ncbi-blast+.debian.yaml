@@ -26,7 +26,7 @@ tags:
 - tag: use::analysing
 - tag: works-with::biological-sequence
 popcon:
-- insts: 836
+- insts: 834
   olde: 642
   recent: 110
-  vote: 84
+  vote: 82

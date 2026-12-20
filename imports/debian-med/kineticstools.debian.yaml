@@ -13,6 +13,6 @@ registries:
   name: OMICtools
 popcon:
 - insts: 118
-  olde: 90
-  recent: 25
-  vote: 3
+  olde: 86
+  recent: 26
+  vote: 6

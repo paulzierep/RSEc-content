@@ -37,7 +37,7 @@ tags:
 - tag: uitoolkit::xlib
 - tag: x11::application
 popcon:
-- insts: 465
-  olde: 407
-  recent: 35
-  vote: 23
+- insts: 463
+  olde: 403
+  recent: 36
+  vote: 24

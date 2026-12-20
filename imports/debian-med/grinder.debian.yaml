@@ -18,6 +18,6 @@ bib:
   value: 10.1093/nar/gks251
 popcon:
 - insts: 128
-  olde: 97
-  recent: 25
-  vote: 6
+  olde: 93
+  recent: 26
+  vote: 9

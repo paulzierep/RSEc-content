@@ -36,6 +36,6 @@ bib:
   value: 10.1101/gr.111351.110
 popcon:
 - insts: 125
-  olde: 93
-  recent: 28
-  vote: 4
+  olde: 88
+  recent: 29
+  vote: 8

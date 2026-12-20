@@ -16,6 +16,6 @@ bib:
   value: 10.1371/journal.pgen.1004766
 popcon:
 - insts: 128
-  olde: 98
-  recent: 25
-  vote: 5
+  olde: 94
+  recent: 26
+  vote: 8

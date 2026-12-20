@@ -24,7 +24,7 @@ tags:
 - tag: uitoolkit::wxwidgets
 - tag: x11::application
 popcon:
-- insts: 191
-  olde: 152
+- insts: 189
+  olde: 146
   recent: 29
-  vote: 10
+  vote: 14

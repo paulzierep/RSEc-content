@@ -32,6 +32,6 @@ bib:
   value: 10.1093/nar/gkq1212
 popcon:
 - insts: 129
-  olde: 99
-  recent: 26
-  vote: 4
+  olde: 95
+  recent: 27
+  vote: 7

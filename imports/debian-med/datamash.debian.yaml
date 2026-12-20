@@ -12,7 +12,7 @@ registries:
 - entry: SCR_016067
   name: SciCrunch
 popcon:
-- insts: 736
+- insts: 734
   olde: 602
-  recent: 85
-  vote: 49
+  recent: 80
+  vote: 52

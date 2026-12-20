@@ -2,7 +2,7 @@ package: r-bioc-geneplotter
 distribution: debian
 release: sid
 component: main
-version: 1.90.0
+version: 1.92.0
 source: r-bioc-geneplotter
 homepage: https://bioconductor.org/packages/geneplotter/
 license: unknown
@@ -17,6 +17,6 @@ registries:
   name: conda:bioconda
 popcon:
 - insts: 157
-  olde: 125
-  recent: 26
-  vote: 6
+  olde: 120
+  recent: 28
+  vote: 9

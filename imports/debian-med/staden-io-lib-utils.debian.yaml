@@ -23,6 +23,6 @@ tags:
 - tag: use::analysing
 popcon:
 - insts: 140
-  olde: 102
+  olde: 98
   recent: 27
-  vote: 11
+  vote: 15

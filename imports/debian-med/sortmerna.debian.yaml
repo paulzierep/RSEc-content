@@ -22,6 +22,6 @@ bib:
   value: 10.1093/bioinformatics/bts611
 popcon:
 - insts: 130
-  olde: 101
-  recent: 26
-  vote: 3
+  olde: 96
+  recent: 27
+  vote: 7

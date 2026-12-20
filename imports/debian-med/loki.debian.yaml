@@ -18,7 +18,7 @@ tags:
 - tag: works-with-format::TODO
 - tag: works-with::TODO
 popcon:
-- insts: 310
-  olde: 126
-  recent: 51
-  vote: 133
+- insts: 309
+  olde: 127
+  recent: 42
+  vote: 140

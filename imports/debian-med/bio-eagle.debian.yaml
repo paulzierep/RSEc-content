@@ -19,6 +19,6 @@ bib:
   value: 10.1038/ng.3679
 popcon:
 - insts: 127
-  olde: 36
-  recent: 19
-  vote: 72
+  olde: 30
+  recent: 18
+  vote: 79

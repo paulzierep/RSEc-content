@@ -48,6 +48,6 @@ tags:
 - tag: works-with::biological-sequence
 popcon:
 - insts: 130
-  olde: 100
-  recent: 26
-  vote: 4
+  olde: 96
+  recent: 27
+  vote: 7

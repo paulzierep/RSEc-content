@@ -2,7 +2,7 @@ package: python3-biopython-sql
 distribution: debian
 release: sid
 component: main
-version: '1.88'
+version: '1.89'
 source: python-biopython
 homepage: https://biopython.org
 license: unknown

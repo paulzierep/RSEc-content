@@ -15,7 +15,7 @@ tags:
 - tag: role::program
 - tag: uitoolkit::qt
 popcon:
-- insts: 134
-  olde: 104
-  recent: 25
-  vote: 5
+- insts: 133
+  olde: 99
+  recent: 26
+  vote: 8

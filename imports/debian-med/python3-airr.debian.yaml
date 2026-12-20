@@ -10,7 +10,7 @@ license: unknown
 blend: debian-med
 description_md5: 4f3fdabb6731ccdc1771ed8429af3be4
 popcon:
-- insts: 124
-  olde: 85
+- insts: 123
+  olde: 81
   recent: 27
-  vote: 12
+  vote: 15

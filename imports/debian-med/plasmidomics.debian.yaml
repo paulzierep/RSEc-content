@@ -26,7 +26,7 @@ tags:
 - tag: works-with::image:vector
 - tag: x11::application
 popcon:
-- insts: 130
-  olde: 98
+- insts: 129
+  olde: 93
   recent: 27
-  vote: 5
+  vote: 9

@@ -19,6 +19,6 @@ registries:
   name: guix
 popcon:
 - insts: 207
-  olde: 177
-  recent: 25
-  vote: 5
+  olde: 172
+  recent: 26
+  vote: 9

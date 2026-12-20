@@ -2,7 +2,7 @@ package: r-bioc-metagenomeseq
 distribution: debian
 release: sid
 component: main
-version: 1.54.0
+version: 1.56.0
 source: r-bioc-metagenomeseq
 homepage: https://bioconductor.org/packages/metagenomeSeq/
 license: unknown
@@ -17,6 +17,6 @@ registries:
   name: conda:bioconda
 popcon:
 - insts: 137
-  olde: 105
-  recent: 26
-  vote: 6
+  olde: 100
+  recent: 28
+  vote: 9

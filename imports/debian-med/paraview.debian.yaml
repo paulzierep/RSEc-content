@@ -13,7 +13,7 @@ tags:
 - tag: uitoolkit::qt
 - tag: use::viewing
 popcon:
-- insts: 1214
-  olde: 967
-  recent: 98
-  vote: 149
+- insts: 1200
+  olde: 951
+  recent: 93
+  vote: 156

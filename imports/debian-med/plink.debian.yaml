@@ -27,8 +27,8 @@ tags:
 - tag: interface::commandline
 - tag: role::program
 popcon:
-- insts: 226
+- insts: 225
   nofiles: 1
-  olde: 81
-  recent: 23
-  vote: 121
+  olde: 76
+  recent: 19
+  vote: 129
