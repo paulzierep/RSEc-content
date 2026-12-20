@@ -22,6 +22,6 @@ tags:
 - tag: devel::library
 popcon:
 - insts: 142
-  olde: 109
-  recent: 27
-  vote: 6
+  olde: 105
+  recent: 28
+  vote: 9

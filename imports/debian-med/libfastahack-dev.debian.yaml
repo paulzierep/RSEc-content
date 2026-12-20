@@ -14,7 +14,7 @@ registries:
 - entry: fastahack
   name: conda:bioconda
 popcon:
-- insts: 111
-  olde: 82
-  recent: 25
-  vote: 4
+- insts: 110
+  olde: 79
+  recent: 26
+  vote: 5

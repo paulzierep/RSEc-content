@@ -18,6 +18,6 @@ bib:
   value: 10.1093/bioinformatics
 popcon:
 - insts: 133
-  olde: 103
-  recent: 26
-  vote: 4
+  olde: 99
+  recent: 27
+  vote: 7

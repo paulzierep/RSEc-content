@@ -14,7 +14,7 @@ registries:
 - entry: r-rotl
   name: conda:conda-forge
 popcon:
-- insts: 161
-  olde: 124
-  recent: 27
-  vote: 10
+- insts: 159
+  olde: 119
+  recent: 29
+  vote: 11

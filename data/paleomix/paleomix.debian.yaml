@@ -20,6 +20,6 @@ bib:
   value: 10.1038/nprot.2014.063
 popcon:
 - insts: 118
-  olde: 84
-  recent: 27
-  vote: 7
+  olde: 80
+  recent: 28
+  vote: 10

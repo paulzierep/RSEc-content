@@ -18,6 +18,6 @@ bib:
   value: 10.1371/journal.pcbi.1004041
 popcon:
 - insts: 128
-  olde: 94
-  recent: 28
-  vote: 6
+  olde: 90
+  recent: 29
+  vote: 9

@@ -35,7 +35,7 @@ tags:
 - tag: use::filtering
 - tag: works-with::biological-sequence
 popcon:
-- insts: 558
-  olde: 418
-  recent: 83
-  vote: 57
+- insts: 561
+  olde: 427
+  recent: 78
+  vote: 56

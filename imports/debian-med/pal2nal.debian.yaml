@@ -20,6 +20,6 @@ bib:
   value: 10.1093/nar/gkl315
 popcon:
 - insts: 211
-  olde: 175
+  olde: 172
   recent: 28
-  vote: 8
+  vote: 11

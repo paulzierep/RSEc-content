@@ -33,7 +33,7 @@ tags:
 - tag: works-with-format::plaintext
 - tag: works-with::TODO
 popcon:
-- insts: 289
-  olde: 246
-  recent: 32
-  vote: 11
+- insts: 288
+  olde: 240
+  recent: 33
+  vote: 15

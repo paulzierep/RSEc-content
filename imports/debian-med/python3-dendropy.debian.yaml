@@ -15,7 +15,7 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/btq228
 popcon:
-- insts: 154
-  olde: 111
-  recent: 29
-  vote: 14
+- insts: 153
+  olde: 105
+  recent: 30
+  vote: 18

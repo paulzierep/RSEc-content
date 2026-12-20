@@ -10,6 +10,6 @@ blend: debian-med
 description_md5: dadfacd237f394ea606ea2c8d1092c7a
 popcon:
 - insts: 136
-  olde: 105
-  recent: 27
-  vote: 4
+  olde: 101
+  recent: 28
+  vote: 7

@@ -14,7 +14,7 @@ registries:
 - entry: python-ont-fast5-api
   name: guix
 popcon:
-- insts: 103
-  olde: 73
-  recent: 25
-  vote: 5
+- insts: 104
+  olde: 70
+  recent: 27
+  vote: 7

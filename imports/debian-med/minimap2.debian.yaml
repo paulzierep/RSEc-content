@@ -17,8 +17,8 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/bty191
 popcon:
-- insts: 241
+- insts: 238
   nofiles: 1
-  olde: 198
-  recent: 30
-  vote: 12
+  olde: 194
+  recent: 29
+  vote: 14

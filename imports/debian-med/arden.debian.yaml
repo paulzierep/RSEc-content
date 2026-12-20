@@ -32,6 +32,6 @@ bib:
   value: 10.1093/bioinformatics/btt255
 popcon:
 - insts: 127
-  olde: 98
+  olde: 95
   recent: 26
-  vote: 3
+  vote: 6

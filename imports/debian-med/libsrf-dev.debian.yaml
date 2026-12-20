@@ -13,5 +13,4 @@ tags:
 - tag: role::shared-lib
 popcon:
 - insts: 105
-  nofiles: 104
-  olde: 1
+  nofiles: 105

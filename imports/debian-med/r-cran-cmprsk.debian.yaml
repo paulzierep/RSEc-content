@@ -12,8 +12,8 @@ bib:
 - key: doi
   value: 10.2307/2670170
 popcon:
-- insts: 1261
+- insts: 1263
   nofiles: 1
-  olde: 1012
-  recent: 101
-  vote: 147
+  olde: 1011
+  recent: 100
+  vote: 151

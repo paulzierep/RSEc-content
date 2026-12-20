@@ -21,7 +21,7 @@ tags:
 - tag: x11::applet
 - tag: x11::application
 popcon:
-- insts: 349
-  olde: 206
-  recent: 14
-  vote: 129
+- insts: 352
+  olde: 202
+  recent: 13
+  vote: 137

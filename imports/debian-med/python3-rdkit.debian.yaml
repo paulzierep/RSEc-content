@@ -15,6 +15,6 @@ registries:
   name: SciCrunch
 popcon:
 - insts: 148
-  olde: 15
-  recent: 15
+  olde: 14
+  recent: 16
   vote: 118

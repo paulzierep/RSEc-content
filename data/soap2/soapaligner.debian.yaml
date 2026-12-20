@@ -23,6 +23,6 @@ bib:
   value: 10.1093/bioinformatics/btn025
 popcon:
 - insts: 125
-  olde: 98
-  recent: 24
-  vote: 3
+  olde: 94
+  recent: 25
+  vote: 6

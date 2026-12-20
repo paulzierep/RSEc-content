@@ -20,6 +20,6 @@ bib:
   value: 10.1093/bioinformatics/btu638
 popcon:
 - insts: 218
-  olde: 165
-  recent: 28
-  vote: 25
+  olde: 157
+  recent: 29
+  vote: 32

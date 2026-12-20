@@ -40,7 +40,7 @@ registries:
 - entry: picard
   name: conda:bioconda
 popcon:
-- insts: 272
-  olde: 234
+- insts: 270
+  olde: 230
   recent: 29
-  vote: 9
+  vote: 11

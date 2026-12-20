@@ -30,7 +30,7 @@ tags:
 - tag: works-with::video
 - tag: x11::application
 popcon:
-- insts: 406
-  olde: 353
-  recent: 36
-  vote: 17
+- insts: 402
+  olde: 348
+  recent: 35
+  vote: 19

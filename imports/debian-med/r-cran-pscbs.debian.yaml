@@ -19,7 +19,7 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/btr329
 popcon:
-- insts: 144
-  olde: 110
-  recent: 26
-  vote: 8
+- insts: 143
+  olde: 104
+  recent: 28
+  vote: 11

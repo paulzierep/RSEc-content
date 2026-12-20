@@ -16,6 +16,6 @@ bib:
   value: 10.1093/bioinformatics/btw369
 popcon:
 - insts: 125
-  olde: 91
-  recent: 28
-  vote: 6
+  olde: 87
+  recent: 29
+  vote: 9

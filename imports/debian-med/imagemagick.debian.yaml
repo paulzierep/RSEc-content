@@ -29,8 +29,8 @@ tags:
 - tag: works-with::image:raster
 - tag: x11::application
 popcon:
-- insts: 79888
-  nofiles: 71549
-  olde: 5783
-  recent: 487
-  vote: 2069
+- insts: 79537
+  nofiles: 71273
+  olde: 5744
+  recent: 467
+  vote: 2053

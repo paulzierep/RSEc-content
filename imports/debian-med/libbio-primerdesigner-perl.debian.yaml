@@ -15,6 +15,6 @@ tags:
 - tag: role::shared-lib
 popcon:
 - insts: 105
-  olde: 77
-  recent: 25
-  vote: 3
+  olde: 74
+  recent: 26
+  vote: 5

@@ -17,8 +17,8 @@ bib:
 - key: doi
   value: 10.1007/978-3-642-33042-1_31
 popcon:
-- insts: 1525
+- insts: 1521
   nofiles: 1
-  olde: 1235
-  recent: 121
-  vote: 168
+  olde: 1234
+  recent: 115
+  vote: 171

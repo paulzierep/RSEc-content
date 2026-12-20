@@ -15,8 +15,8 @@ bib:
 - key: doi
   value: 10.1093/bioinformatics/btl117
 popcon:
-- insts: 1267
+- insts: 1266
   nofiles: 1
-  olde: 1031
-  recent: 101
-  vote: 134
+  olde: 1025
+  recent: 100
+  vote: 140

@@ -13,6 +13,6 @@ tags:
 - tag: role::devel-lib
 popcon:
 - insts: 117
-  olde: 83
-  recent: 29
-  vote: 5
+  olde: 82
+  recent: 28
+  vote: 7

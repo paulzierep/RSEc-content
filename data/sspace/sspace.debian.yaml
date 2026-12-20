@@ -22,6 +22,6 @@ bib:
   value: 10.1093/bioinformatics/btq683
 popcon:
 - insts: 128
-  olde: 97
-  recent: 26
-  vote: 5
+  olde: 92
+  recent: 27
+  vote: 9

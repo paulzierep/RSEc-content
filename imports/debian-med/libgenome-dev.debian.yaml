@@ -13,6 +13,6 @@ registries:
   name: conda:bioconda
 popcon:
 - insts: 103
-  olde: 73
-  recent: 25
-  vote: 5
+  olde: 71
+  recent: 26
+  vote: 6

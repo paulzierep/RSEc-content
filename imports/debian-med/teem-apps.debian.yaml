@@ -13,7 +13,7 @@ tags:
 - tag: interface::commandline
 - tag: role::program
 popcon:
-- insts: 461
-  olde: 356
-  recent: 72
-  vote: 33
+- insts: 465
+  olde: 366
+  recent: 69
+  vote: 30

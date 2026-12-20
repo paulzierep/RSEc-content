@@ -24,6 +24,6 @@ bib:
   value: 10.1093/bioinformatics/bts277
 popcon:
 - insts: 142
-  olde: 105
-  recent: 25
-  vote: 12
+  olde: 102
+  recent: 26
+  vote: 14

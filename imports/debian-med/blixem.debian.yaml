@@ -29,6 +29,6 @@ bib:
   value: 10.1016/0378-1119(95)00714-8
 popcon:
 - insts: 128
-  olde: 97
-  recent: 26
-  vote: 5
+  olde: 93
+  recent: 27
+  vote: 8

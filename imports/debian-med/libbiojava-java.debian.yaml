@@ -23,8 +23,8 @@ tags:
 - tag: field::biology:bioinformatics
 - tag: role::devel-lib
 popcon:
-- insts: 159
+- insts: 158
   nofiles: 4
-  olde: 115
-  recent: 27
-  vote: 13
+  olde: 110
+  recent: 26
+  vote: 18

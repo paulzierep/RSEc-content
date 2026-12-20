@@ -15,7 +15,7 @@ bib:
   rank: 1
   value: 10.1021/ct100578z
 popcon:
-- insts: 184
-  olde: 136
+- insts: 183
+  olde: 131
   recent: 30
-  vote: 18
+  vote: 22
