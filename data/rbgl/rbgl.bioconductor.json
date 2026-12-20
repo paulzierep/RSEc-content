@@ -93,6 +93,7 @@
         "PFCI",
         "VariantTools",
         "archeofrag",
+        "archeofrag.gui",
         "graph",
         "gwascat",
         "maGUI",
