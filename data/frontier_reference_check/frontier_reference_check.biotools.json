@@ -1,0 +1,108 @@
+{
+    "accessibility": "Open access",
+    "additionDate": "2026-12-27T01:23:53.987818Z",
+    "biotoolsCURIE": "biotools:frontier_reference_check",
+    "biotoolsID": "frontier_reference_check",
+    "cost": "Free of charge (with restrictions)",
+    "credit": [
+        {
+            "email": "hello@frontierresearch.co",
+            "name": "Frontier",
+            "typeEntity": "Institute",
+            "typeRole": [
+                "Provider"
+            ],
+            "url": "https://frontierresearch.co"
+        }
+    ],
+    "description": "Reference checker for manuscripts: checks a paper's reference list before submission. Paste the list in any style, as BibTeX or RIS, or open a PDF or Word file. Each reference is looked up in open indexes of papers, preprints, books and datasets (OpenAlex, Crossref, Europe PMC, DataCite, dblp, Open Library and Semantic Scholar, as its kind asks). The result shows references that could not be found, papers retracted since publication (from the Retraction Watch data in Crossref), and titles, authors, years, journals or DOIs that differ from the record. Free for up to 100 references at a time, without an account. The list is not stored. Also available as a Word add-in.",
+    "documentation": [
+        {
+            "type": [
+                "General"
+            ],
+            "url": "https://frontierresearch.co/blog/reference-checkers-compared"
+        }
+    ],
+    "editPermission": {
+        "type": "private"
+    },
+    "function": [
+        {
+            "input": [
+                {
+                    "data": {
+                        "term": "Citation",
+                        "uri": "http://edamontology.org/data_0970"
+                    },
+                    "format": [
+                        {
+                            "term": "plain text format (unformatted)",
+                            "uri": "http://edamontology.org/format_1964"
+                        }
+                    ]
+                }
+            ],
+            "note": "Finds invented, retracted and wrong references",
+            "operation": [
+                {
+                    "term": "Literature search",
+                    "uri": "http://edamontology.org/operation_0305"
+                },
+                {
+                    "term": "Validation",
+                    "uri": "http://edamontology.org/operation_2428"
+                }
+            ],
+            "output": [
+                {
+                    "data": {
+                        "term": "Report",
+                        "uri": "http://edamontology.org/data_2048"
+                    },
+                    "format": [
+                        {
+                            "term": "HTML",
+                            "uri": "http://edamontology.org/format_2331"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "homepage": "https://frontierresearch.co/check/references",
+    "lastUpdate": "2026-12-27T01:24:30.338623Z",
+    "link": [
+        {
+            "note": "The same check inside Word",
+            "type": [
+                "Other"
+            ],
+            "url": "https://frontierresearch.co/check/references/word"
+        }
+    ],
+    "name": "Frontier Reference Check",
+    "operatingSystem": [
+        "Linux",
+        "Mac",
+        "Windows"
+    ],
+    "owner": "frontierresearch",
+    "toolType": [
+        "Web application"
+    ],
+    "topic": [
+        {
+            "term": "Biology",
+            "uri": "http://edamontology.org/topic_3070"
+        },
+        {
+            "term": "Literature and language",
+            "uri": "http://edamontology.org/topic_3068"
+        },
+        {
+            "term": "Medicine",
+            "uri": "http://edamontology.org/topic_3303"
+        }
+    ]
+}
