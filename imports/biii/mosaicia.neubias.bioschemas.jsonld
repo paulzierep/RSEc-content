@@ -40,6 +40,9 @@
   "http://schema.org/description": "MosaicIA is a tool to analyze the spatial distribution of objects in images. It estimates from an observed particle or object distribution what hypothetical interaction between the objects is most likely to have created this distribution.\n",
   "http://schema.org/featureList": [
     {
+      "@id": "http://edamontology.org/operation_Interactive_segmentation"
+    },
+    {
       "@id": "http://edamontology.org/operation_Image_segmentation"
     },
     {
@@ -47,9 +50,6 @@
     },
     {
       "@id": "http://edamontology.org/operation___Colocalisation_analysis"
-    },
-    {
-      "@id": "http://edamontology.org/operation_Interactive_segmentation"
     }
   ],
   "http://schema.org/name": "MosaicIA",

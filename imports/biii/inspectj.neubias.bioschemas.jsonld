@@ -49,8 +49,8 @@
   "http://schema.org/name": "InspectJ",
   "http://schema.org/publisher": [
     "Jaiswal Astha ",
-    "Lorenz Holger ",
-    "Jafarpour Aliakbar orcid.org/0000-0002-1460-5743"
+    "Jafarpour Aliakbar orcid.org/0000-0002-1460-5743",
+    "Lorenz Holger "
   ],
   "http://schema.org/softwareRequirements": {
     "@id": "http://biii.eu/node/38"

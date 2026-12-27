@@ -42,9 +42,9 @@
   },
   "http://schema.org/name": "Sync Windows",
   "http://schema.org/publisher": [
+    "Kelly Patrick",
     "Hiner Mark",
     "Schindelin Johannes",
-    "Kelly Patrick",
     "Walter Joachim"
   ],
   "http://schema.org/softwareRequirements": {

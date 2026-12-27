@@ -34,9 +34,6 @@
   "@type": "http://schema.org/SoftwareApplication",
   "http://schema.org/applicationSubCategory": [
     {
-      "@id": "http://edamontology.org/topic____Multimodal_imaging"
-    },
-    {
       "@id": "http://edamontology.org/topic__RBHw300pzIYcttGsAmIZvk5"
     },
     {
@@ -44,6 +41,9 @@
     },
     {
       "@id": "http://edamontology.org/topic__RDos3h5yRfjhLUcOImDOFgB"
+    },
+    {
+      "@id": "http://edamontology.org/topic____Multimodal_imaging"
     }
   ],
   "http://schema.org/citation": [

@@ -34,10 +34,10 @@
   "@type": "http://schema.org/SoftwareApplication",
   "http://schema.org/applicationSubCategory": [
     {
-      "@id": "http://edamontology.org/topic_Microscopy"
+      "@id": "http://edamontology.org/topic_Fluorescent_microscopy"
     },
     {
-      "@id": "http://edamontology.org/topic_Fluorescent_microscopy"
+      "@id": "http://edamontology.org/topic_Microscopy"
     }
   ],
   "http://schema.org/citation": [
@@ -65,9 +65,9 @@
   ],
   "http://schema.org/name": "FlyLimbTracker",
   "http://schema.org/publisher": [
+    "Uhlman Virginie",
     "Delgado-Gonzalo Ricardo",
-    "Ramdya Pavan",
-    "Uhlman Virginie"
+    "Ramdya Pavan"
   ],
   "http://schema.org/softwareRequirements": {
     "@id": "http://biii.eu/node/8"
