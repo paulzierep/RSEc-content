@@ -223,7 +223,6 @@
         "multiHiCcompare",
         "muscat",
         "mutscan",
-        "pathdb",
         "phantasus",
         "ppcseq",
         "psichomics",
@@ -257,8 +256,8 @@
         "yarn",
         "zinbwave"
     ],
-    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/edgeR_5.0.0.tgz",
-    "mac.binary.sonoma-arm64.ver": "bin/macosx/sonoma-arm64/contrib/4.6/edgeR_5.0.0.tgz",
+    "mac.binary.big-sur-x86_64.ver": "bin/macosx/big-sur-x86_64/contrib/4.6/edgeR_5.0.1.tgz",
+    "mac.binary.sonoma-arm64.ver": "bin/macosx/sonoma-arm64/contrib/4.6/edgeR_5.0.1.tgz",
     "source.ver": "src/contrib/edgeR_5.0.1.tar.gz",
     "suggestsMe": [
         "ABSSeq",
@@ -312,6 +311,7 @@
         "missMethyl",
         "multiMiR",
         "palasso",
+        "pathdb",
         "pctax",
         "pmartR",
         "raer",
@@ -346,5 +346,5 @@
         "vignettes/edgeR/inst/doc/edgeRUsersGuide.pdf",
         "vignettes/edgeR/inst/doc/intro.html"
     ],
-    "win.binary.ver": "bin/windows/contrib/4.6/edgeR_5.0.0.zip"
+    "win.binary.ver": "bin/windows/contrib/4.6/edgeR_5.0.1.zip"
 }
