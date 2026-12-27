@@ -46,8 +46,8 @@
   },
   "http://schema.org/name": "Best Threshold",
   "http://schema.org/publisher": [
-    "Dufour, Alexandre ",
-    "Provoost, Thomas "
+    "Provoost, Thomas ",
+    "Dufour, Alexandre "
   ],
   "http://schema.org/softwareRequirements": [
     {

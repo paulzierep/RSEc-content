@@ -54,23 +54,23 @@
   },
   "http://schema.org/name": "ClearVolume",
   "http://schema.org/publisher": [
-    "Royer Loic  orcid.org/0000-0002-9991-9724",
-    "Weigert Martin",
-    "Gunther Ulrik",
     "Sbalzarini Ivo",
+    "Maghelli Nicola",
+    "Gunther Ulrik",
     "Jug Florian",
-    "Myers Eugene",
-    "Maghelli Nicola"
+    "Weigert Martin",
+    "Royer Loic  orcid.org/0000-0002-9991-9724",
+    "Myers Eugene"
   ],
   "http://schema.org/softwareRequirements": [
     {
       "@id": "http://biii.eu/node/60"
     },
     {
-      "@id": "http://biii.eu/node/1180"
+      "@id": "http://biii.eu/node/1185"
     },
     {
-      "@id": "http://biii.eu/node/1185"
+      "@id": "http://biii.eu/node/1180"
     }
   ]
 }
